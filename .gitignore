@@ -1,0 +1,7 @@
+.env/
+data/
+compile_flags.txt
+*.ipynb
+build/
+*.bin
+__pycache__
